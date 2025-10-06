@@ -1,7 +1,7 @@
 Welcome to the documentation for Starfarer. This goes over the object oriented programming behind how the game functions.
 
 # Notable Features
-Here is a high level overview of the files within the project sorted by directory. *This wiki is organized based on the file directory found in the Assets folder in the project*
+Here is a high level overview of the files within the project sorted by directory. **This wiki is organized based on the file directory found in the Assets folder in the project.**
 
 Inside the Assets folder is the scripts folder that contains all the behavior scripts for the game's mechanics.
 - The Game folder contains code for changing from the game's main menu to the game itself. It also contains management for the scoring system.
