@@ -1,6 +1,10 @@
 To have enemies appear in the level, we take advantage of the Spawner class.  
 
-# SpawnEnemy()
+# General Spawner Parent Class
+
+This is the primary class that controls how all child spawners spawn enemies.
+
+## SpawnEnemy()
 
 The primary function inside the Spawner class is the function SpawnEnemy().  
 
