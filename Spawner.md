@@ -4,8 +4,8 @@ To have enemies appear in the level, we take advantage of the Spawner class.
 
 The primary function inside the Spawner class is the function SpawnEnemy().  
 
-*Spawner.cs*
 ```
+// Spawner.cs
 protected void SpawnEnemy(GameObject enemy, float spawnChanceTop, float spawnChanceRight, float spawnChanceBottom, float spawnChanceLeft, float maxAmountToSpawn)
 ```
 
