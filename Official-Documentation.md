@@ -1,6 +1,3 @@
-Starfarer Docs
-=================================
-
 Welcome to the documentation for Starfarer. This goes over the object oriented programming behind how the game functions.
 
 ## Notable Features
