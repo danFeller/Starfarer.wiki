@@ -6,4 +6,4 @@ This class controls the behavior for the Ship object in-game. We are able to mov
 
 If the ship collides with another entity like an Asteroid or Enemy, it is destroyed and the game is over.
 
-![alt](https://github.com/danFeller/Starfarer/blob/main/Gifs/general.gif)
+![](https://github.com/danFeller/Starfarer/blob/main/Gifs/general.gif)
